@@ -10,5 +10,25 @@
   "mtk": {
     "name": "Matematika — Kelas IV",
     "questionFile": "questions_mtk.js"
+  },
+  "agama1": {
+    "name": "PAI Bab 1 — Toleransi",
+    "questionFile": "questions_agama.js"
+  },
+  "agama2": {
+    "name": "PAI Bab 2 — Kitab-kitab Allah",
+    "questionFile": "questions_agama.js"
+  },
+  "agama3": {
+    "name": "PAI Bab 3 — Kelestarian Alam",
+    "questionFile": "questions_agama.js"
+  },
+  "agama4": {
+    "name": "PAI Bab 4 — Shalat Gerhana, Istisqa & Jenazah",
+    "questionFile": "questions_agama.js"
+  },
+  "agama5": {
+    "name": "PAI Bab 5 — Daulah Abbasiyah",
+    "questionFile": "questions_agama.js"
   }
 }

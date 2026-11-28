@@ -201,7 +201,7 @@ body {
   gap: 8px;
 }
 
-#question-text { font-size: 1.08rem; line-height: 1.65; font-weight: 500; }
+#question-text { font-size: 1.08rem; line-height: 1.65; font-weight: 500; white-space: pre-line; }
 .hint { font-size: 0.78rem; color: var(--gold); font-style: italic; opacity: 0.85; }
 
 /* ── OPTIONS GRID ── */
