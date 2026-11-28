@@ -11,6 +11,14 @@
     "name": "Matematika — Kelas IV",
     "questionFile": "questions_mtk.js"
   },
+  "ppkn": {
+    "name": "PPKn — Kelas IV",
+    "questionFile": "questions_ppkn.js"
+  },
+  "pai4": {
+    "name": "PAI & Budi Pekerti — Kelas IV",
+    "questionFile": "questions_pai4.js"
+  },
   "agama1": {
     "name": "PAI Bab 1 — Toleransi",
     "questionFile": "questions_agama.js"
