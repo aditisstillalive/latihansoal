@@ -30,5 +30,49 @@
   "agama5": {
     "name": "PAI Bab 5 — Daulah Abbasiyah",
     "questionFile": "questions_agama.js"
+  },
+  "uas8-pai": {
+    "name": "UAS Kelas 8 — PAI & Budi Pekerti",
+    "questionFile": "questions_uas8.js"
+  },
+  "uas8-mtk": {
+    "name": "UAS Kelas 8 — Matematika",
+    "questionFile": "questions_uas8.js"
+  },
+  "uas8-ppkn": {
+    "name": "UAS Kelas 8 — Pendidikan Pancasila",
+    "questionFile": "questions_uas8.js"
+  },
+  "uas8-bing": {
+    "name": "UAS Kelas 8 — Bahasa Inggris",
+    "questionFile": "questions_uas8.js"
+  },
+  "uas8-bindo": {
+    "name": "UAS Kelas 8 — Bahasa Indonesia",
+    "questionFile": "questions_uas8.js"
+  },
+  "uas8-musik": {
+    "name": "UAS Kelas 8 — Seni Musik",
+    "questionFile": "questions_uas8.js"
+  },
+  "uas8-ipa": {
+    "name": "UAS Kelas 8 — IPA",
+    "questionFile": "questions_uas8.js"
+  },
+  "uas8-pjok": {
+    "name": "UAS Kelas 8 — PJOK",
+    "questionFile": "questions_uas8.js"
+  },
+  "uas8-inf": {
+    "name": "UAS Kelas 8 — Informatika",
+    "questionFile": "questions_uas8.js"
+  },
+  "uas8-ips": {
+    "name": "UAS Kelas 8 — IPS",
+    "questionFile": "questions_uas8.js"
+  },
+  "uas8-sunda": {
+    "name": "UAS Kelas 8 — Bahasa Sunda",
+    "questionFile": "questions_uas8.js"
   }
 }

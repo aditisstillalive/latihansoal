@@ -185,6 +185,13 @@ function renderQuestion() {
   document.getElementById('score-val').textContent = score;
   document.getElementById('progress-bar').style.width = `${(currentIndex / total) * 100}%`;
   document.getElementById('question-text').textContent = q.question;
+  const passage = document.getElementById('question-passage');
+  passage.textContent = q.passage || '';
+  passage.hidden = !q.passage;
+  const img = document.getElementById('question-image');
+  if (q.image) img.src = q.image; else img.removeAttribute('src');
+  img.classList.toggle('wide', !!q.imageWide);
+  document.getElementById('question-image-wrap').hidden = !q.image;
   document.getElementById('multiple-hint').style.display = q.type === 'multiple' ? 'block' : 'none';
 
   const fb = document.getElementById('feedback-box');
