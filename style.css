@@ -399,3 +399,4 @@ body {
 .lb-table th:nth-child(2), .lb-table td:nth-child(2) { text-align: left; word-break: break-word; }
 .lb-table tr.me td { background: rgba(241,196,15,0.12); color: var(--gold); font-weight: 700; }
 .lb-empty { color: var(--muted); font-style: italic; margin-bottom: 24px; }
+.bank-note { text-align: center; margin: -8px 0 16px; }

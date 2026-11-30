@@ -6,12 +6,14 @@ const { validateEntry, validateSubject } = require('./_validate');
 
 const TOP_N = 10;
 
+// Ranked by share of correct answers (sessions can differ in length), then by time.
+
 async function topEntries(sql, subject) {
   const rows = await sql`
     SELECT id, name, correct, total, duration_ms, created_at
     FROM leaderboard
     WHERE subject = ${subject}
-    ORDER BY correct DESC, duration_ms ASC, created_at ASC
+    ORDER BY correct::float / total DESC, duration_ms ASC, created_at ASC
     LIMIT ${TOP_N}`;
   return rows.map(r => ({
     id: r.id,
@@ -45,7 +47,8 @@ module.exports = async function handler(req, res) {
       const [{ ahead }] = await sql`
         SELECT count(*)::int AS ahead FROM leaderboard
         WHERE subject = ${subject}
-          AND (correct > ${correct} OR (correct = ${correct} AND duration_ms < ${durationMs}))`;
+          AND (correct * ${total} > ${correct} * total
+               OR (correct * ${total} = ${correct} * total AND duration_ms < ${durationMs}))`;
 
       return res.status(200).json({ id, rank: ahead + 1, entries: await topEntries(sql, subject) });
     }

@@ -15,6 +15,8 @@ let lastResult = null;
 const COLORS = ['c0', 'c1', 'c2', 'c3'];
 const LETTERS = ['A', 'B', 'C', 'D'];
 const NAME_KEY = 'latihansoal.playerName';
+const QUESTIONS_PER_SESSION = 20;
+const TYPES = ['single', 'multiple', 'truefalse'];
 
 function shuffle(arr) {
   const a = [...arr];
@@ -101,12 +103,40 @@ function getAllQuestions() {
   return currentSubjectData?.bab.flatMap(bab => bab.questions) || [];
 }
 
+function groupByType(questions) {
+  const pool = { single: [], multiple: [], truefalse: [] };
+  questions.forEach(q => pool[q.type].push(q));
+  return pool;
+}
+
+// How many questions of each type one session takes from the bank:
+// proportional to the bank, capped at QUESTIONS_PER_SESSION in total.
+function sessionQuota(pool) {
+  const total = TYPES.reduce((n, t) => n + pool[t].length, 0);
+  const target = Math.min(QUESTIONS_PER_SESSION, total);
+  const quota = {};
+  TYPES.forEach(t => { quota[t] = Math.floor(target * pool[t].length / total) || 0; });
+  // Hand out the leftover seats to the types with the largest remainders
+  let left = target - TYPES.reduce((n, t) => n + quota[t], 0);
+  const byRemainder = [...TYPES].sort((a, b) =>
+    (target * pool[b].length / total) % 1 - (target * pool[a].length / total) % 1);
+  for (const t of byRemainder) {
+    if (left === 0) break;
+    if (quota[t] < pool[t].length) { quota[t]++; left--; }
+  }
+  return quota;
+}
+
 function updateQuestionCounts() {
   const questions = getAllQuestions();
-  const countOf = type => questions.filter(q => q.type === type).length;
-  document.getElementById('pg-count').textContent = countOf('single');
-  document.getElementById('mc-count').textContent = countOf('multiple');
-  document.getElementById('bs-count').textContent = countOf('truefalse');
+  const quota = sessionQuota(groupByType(questions));
+  document.getElementById('pg-count').textContent = quota.single;
+  document.getElementById('mc-count').textContent = quota.multiple;
+  document.getElementById('bs-count').textContent = quota.truefalse;
+  const picked = TYPES.reduce((n, t) => n + quota[t], 0);
+  document.getElementById('bank-note').textContent = picked < questions.length
+    ? `${picked} soal diambil acak dari ${questions.length} soal setiap latihan`
+    : `${questions.length} soal`;
 }
 
 function showScreen(id) {
@@ -135,13 +165,11 @@ function startQuiz() {
   score = 0;
   scores = { pg: 0, mc: 0, bs: 0 };
 
-  const pool = { single: [], multiple: [], truefalse: [] };
-  getAllQuestions().forEach(q => pool[q.type].push(q));
-  activeQuestions = [
-    ...shuffle(pool.single),
-    ...shuffle(pool.multiple),
-    ...shuffle(pool.truefalse)
-  ].map(shuffleOptions);
+  const pool = groupByType(getAllQuestions());
+  const quota = sessionQuota(pool);
+  activeQuestions = TYPES
+    .flatMap(t => shuffle(pool[t]).slice(0, quota[t]))
+    .map(shuffleOptions);
 
   if (activeQuestions.length === 0) {
     alert('Tidak ada soal tersedia untuk mata pelajaran ini. Silakan pilih mata pelajaran lain.');
