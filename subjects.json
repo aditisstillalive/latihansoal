@@ -51,6 +51,10 @@
     "name": "UAS Kelas 8 — Pendidikan Pancasila",
     "questionFile": "questions_uas8.js"
   },
+  "ppkn8": {
+    "name": "Pendidikan Pancasila — Kelas VIII (ASAS)",
+    "questionFile": "questions_ppkn8.js"
+  },
   "uas8-bing": {
     "name": "UAS Kelas 8 — Bahasa Inggris",
     "questionFile": "questions_uas8.js"
