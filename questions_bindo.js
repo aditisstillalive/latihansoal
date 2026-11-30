@@ -405,6 +405,391 @@ const subjects = {
             "explanation": "Salah, paragraf deskripsi bertujuan agar pembaca dapat melihat, mendengar, atau merasakan objek tersebut, bukan menyembunyikannya."
           }
         ]
+      },
+      {
+        "id": 5,
+        "name": "Unsur Kalimat, Imbuhan me-, dan Kosakata",
+        "questions": [
+          {
+            "id": 31,
+            "type": "single",
+            "question": "Doni membeli sayur di pasar.\nKata yang berfungsi sebagai objek dalam kalimat tersebut adalah...",
+            "options": [
+              "Doni",
+              "membeli",
+              "sayur",
+              "di pasar"
+            ],
+            "answer": 2,
+            "explanation": "Objek adalah sasaran yang dikenai tindakan: sayur. Doni = subjek, membeli = predikat, di pasar = keterangan tempat."
+          },
+          {
+            "id": 32,
+            "type": "single",
+            "question": "Kalimat berikut yang termasuk kalimat transitif adalah...",
+            "options": [
+              "Mona menutup pintu.",
+              "Mona tidur tepat waktu.",
+              "Adik menangis di kamar.",
+              "Ayah pergi ke kantor."
+            ],
+            "answer": 0,
+            "explanation": "Kalimat transitif memerlukan objek. Pada 'Mona menutup pintu', objeknya adalah pintu."
+          },
+          {
+            "id": 33,
+            "type": "single",
+            "question": "Kata dasar sapu jika mendapat awalan me- menjadi...",
+            "options": [
+              "mensapu",
+              "menyapu",
+              "mesapu",
+              "mennyapu"
+            ],
+            "answer": 1,
+            "explanation": "Huruf s pada kata dasar luluh jika bertemu awalan me-: me- + sapu = menyapu."
+          },
+          {
+            "id": 34,
+            "type": "single",
+            "question": "Kata dasar karang jika mendapat awalan me- menjadi...",
+            "options": [
+              "mekarang",
+              "mengkarang",
+              "mengarang",
+              "menarang"
+            ],
+            "answer": 2,
+            "explanation": "Huruf k pada kata dasar luluh: me- + karang = mengarang."
+          },
+          {
+            "id": 35,
+            "type": "single",
+            "question": "Astrafobia adalah ketakutan yang sangat berlebihan terhadap...",
+            "options": [
+              "ketinggian",
+              "guntur dan kilat",
+              "air",
+              "kegelapan"
+            ],
+            "answer": 1,
+            "explanation": "Astrafobia adalah ketakutan berlebihan terhadap guntur dan kilat."
+          },
+          {
+            "id": 36,
+            "type": "single",
+            "question": "Kata sapaan untuk ibu dalam bahasa Batak adalah...",
+            "options": [
+              "Inang",
+              "Ambu",
+              "Biyung",
+              "Mami"
+            ],
+            "answer": 0,
+            "explanation": "Dalam bahasa Batak, ibu dipanggil Inang."
+          },
+          {
+            "id": 37,
+            "type": "single",
+            "question": "\"Angin berbisik lembut di telingaku.\"\nKalimat tersebut menggunakan majas...",
+            "options": [
+              "hiperbola",
+              "personifikasi",
+              "metafora",
+              "simile"
+            ],
+            "answer": 1,
+            "explanation": "Majas personifikasi mengumpamakan benda mati (angin) seolah bisa berperilaku seperti manusia (berbisik)."
+          },
+          {
+            "id": 38,
+            "type": "single",
+            "question": "\"Ia kaya, ... kikir.\"\nKata penghubung yang tepat untuk melengkapi kalimat tersebut adalah...",
+            "options": [
+              "dan",
+              "atau",
+              "tetapi",
+              "karena"
+            ],
+            "answer": 2,
+            "explanation": "Tetapi menyatakan pertentangan: kaya bertentangan dengan kikir."
+          },
+          {
+            "id": 39,
+            "type": "single",
+            "question": "Kata tanya yang digunakan untuk menanyakan sebab atau alasan adalah...",
+            "options": [
+              "apa",
+              "kapan",
+              "mengapa",
+              "di mana"
+            ],
+            "answer": 2,
+            "explanation": "Mengapa digunakan untuk menanyakan sebab atau alasan terjadinya peristiwa."
+          },
+          {
+            "id": 40,
+            "type": "single",
+            "question": "Dalam wawancara, orang yang memberikan informasi disebut...",
+            "options": [
+              "pewawancara",
+              "narasumber",
+              "pembaca",
+              "penonton"
+            ],
+            "answer": 1,
+            "explanation": "Narasumber adalah orang yang memberikan informasi. Pewawancara adalah orang yang bertanya."
+          },
+          {
+            "id": 41,
+            "type": "multiple",
+            "question": "Pilih semua kalimat transitif!",
+            "options": [
+              "Mona mencuci piring.",
+              "Kakak membaca buku.",
+              "Mona makan secara teratur.",
+              "Adik tidur di kamar."
+            ],
+            "answer": [
+              0,
+              1
+            ],
+            "explanation": "Mencuci piring dan membaca buku memerlukan objek (transitif). Dua kalimat lainnya tidak memiliki objek (intransitif)."
+          },
+          {
+            "id": 42,
+            "type": "multiple",
+            "question": "Pilih semua pasangan awalan me- dan kata dasar yang BENAR!",
+            "options": [
+              "me- + tiup = meniup",
+              "me- + potong = memotong",
+              "me- + sapu = mensapu",
+              "me- + karang = mengarang"
+            ],
+            "answer": [
+              0,
+              1,
+              3
+            ],
+            "explanation": "Huruf k, t, s, p luluh jika bertemu awalan me-. Yang benar me- + sapu = menyapu, bukan mensapu."
+          },
+          {
+            "id": 43,
+            "type": "multiple",
+            "question": "Pilih semua kata yang merupakan homonim (tulisan sama, arti berbeda)!",
+            "options": [
+              "bisa (mampu / racun ular)",
+              "bulan (satelit bumi / nama penanggalan)",
+              "buku",
+              "meja"
+            ],
+            "answer": [
+              0,
+              1
+            ],
+            "explanation": "Bisa dan bulan memiliki tulisan dan pelafalan sama tetapi dua arti berbeda."
+          },
+          {
+            "id": 44,
+            "type": "multiple",
+            "question": "Pilih semua kata berawalan ber- yang bermakna memiliki atau mempunyai!",
+            "options": [
+              "berbunga",
+              "berkaki",
+              "berlari",
+              "bersedih"
+            ],
+            "answer": [
+              0,
+              1
+            ],
+            "explanation": "Berbunga = mempunyai bunga, berkaki = mempunyai kaki. Berlari = melakukan tindakan, bersedih = berada dalam keadaan."
+          },
+          {
+            "id": 45,
+            "type": "multiple",
+            "question": "Pilih semua pasangan jenis teks dan cirinya yang BENAR!",
+            "options": [
+              "Narasi: menceritakan peristiwa secara berurutan waktu",
+              "Prosedur: berisi langkah-langkah melakukan sesuatu",
+              "Deskripsi: berisi pendapat disertai alasan",
+              "Argumentasi: menggambarkan objek secara rinci"
+            ],
+            "answer": [
+              0,
+              1
+            ],
+            "explanation": "Pendapat disertai alasan adalah ciri teks argumentasi, sedangkan menggambarkan objek secara rinci adalah ciri teks deskripsi."
+          },
+          {
+            "id": 46,
+            "type": "multiple",
+            "question": "Pilih semua kalimat yang tanda bacanya sudah tepat!",
+            "options": [
+              "Siapa yang berteriak sekeras itu?",
+              "Doni, tolong nyalakan lampu itu!",
+              "Kakak sedang membuat bolu?",
+              "Kamu mau minum teh atau air putih."
+            ],
+            "answer": [
+              0,
+              1
+            ],
+            "explanation": "Kalimat tanya diakhiri tanda tanya dan kalimat perintah diakhiri tanda seru. 'Kakak sedang membuat bolu' adalah kalimat berita (titik), dan 'Kamu mau minum teh atau air putih' adalah kalimat tanya (tanda tanya)."
+          },
+          {
+            "id": 47,
+            "type": "multiple",
+            "question": "Pilih semua ciri kalimat persuasif!",
+            "options": [
+              "Bersifat mengajak atau membujuk",
+              "Menggunakan kata ajakan seperti ayo, mari, atau yuk",
+              "Berisi langkah-langkah membuat sesuatu",
+              "Disusun dengan kalimat panjang dan berbelit-belit"
+            ],
+            "answer": [
+              0,
+              1
+            ],
+            "explanation": "Kalimat persuasif mengajak atau membujuk, memakai kata ajakan, dan disusun singkat, jelas, serta menarik."
+          },
+          {
+            "id": 48,
+            "type": "multiple",
+            "question": "Pilih semua hal yang perlu dilakukan sebelum wawancara!",
+            "options": [
+              "Menentukan topik wawancara",
+              "Membuat janji dengan narasumber",
+              "Menyusun daftar pertanyaan",
+              "Datang tanpa memberi tahu narasumber"
+            ],
+            "answer": [
+              0,
+              1,
+              2
+            ],
+            "explanation": "Sebelum wawancara kita menentukan topik, membuat janji, menyusun pertanyaan, dan menyiapkan alat tulis atau perekam."
+          },
+          {
+            "id": 49,
+            "type": "multiple",
+            "question": "Pilih semua pasangan kata penghubung dan maknanya yang BENAR!",
+            "options": [
+              "dan: penambahan",
+              "atau: pilihan",
+              "karena: pertentangan",
+              "tetapi: pertentangan"
+            ],
+            "answer": [
+              0,
+              1,
+              3
+            ],
+            "explanation": "Karena menyatakan sebab atau alasan, bukan pertentangan."
+          },
+          {
+            "id": 50,
+            "type": "multiple",
+            "question": "Pilih semua kalimat persuasif!",
+            "options": [
+              "Ayo, buang sampah pada tempatnya!",
+              "Mari hemat air demi masa depan!",
+              "Sampah itu dibuang kemarin sore.",
+              "Ibu memasak nasi di dapur."
+            ],
+            "answer": [
+              0,
+              1
+            ],
+            "explanation": "Kalimat persuasif berisi ajakan, ditandai kata ayo dan mari. Dua kalimat lainnya hanya memberi informasi."
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "Ide Pokok, Kamus, Tanda Baca, dan Wawancara",
+        "questions": [
+          {
+            "id": 51,
+            "type": "truefalse",
+            "question": "Ide pokok paragraf terdapat di dalam kalimat utama.",
+            "options": [],
+            "answer": true,
+            "explanation": "Benar. Kalimat utama bisa berada di awal, akhir, atau awal dan akhir paragraf."
+          },
+          {
+            "id": 52,
+            "type": "truefalse",
+            "question": "Ide pendukung berfungsi menjelaskan dan merinci ide pokok.",
+            "options": [],
+            "answer": true,
+            "explanation": "Benar. Ide pendukung membuat paragraf lebih jelas."
+          },
+          {
+            "id": 53,
+            "type": "truefalse",
+            "question": "Teks prosedur menceritakan rangkaian peristiwa berdasarkan urutan waktu.",
+            "options": [],
+            "answer": false,
+            "explanation": "Salah. Itu ciri teks narasi. Teks prosedur berisi langkah-langkah melakukan atau membuat sesuatu."
+          },
+          {
+            "id": 54,
+            "type": "truefalse",
+            "question": "Kalimat intransitif memerlukan objek agar maknanya lengkap.",
+            "options": [],
+            "answer": false,
+            "explanation": "Salah. Kalimat intransitif tidak memerlukan objek, contohnya 'Mona tidur tepat waktu.'"
+          },
+          {
+            "id": 55,
+            "type": "truefalse",
+            "question": "Kata-kata dalam kamus disusun berdasarkan urutan abjad.",
+            "options": [],
+            "answer": true,
+            "explanation": "Benar. Kamus (KBBI) disusun menurut urutan abjad."
+          },
+          {
+            "id": 56,
+            "type": "truefalse",
+            "question": "Kata sistematis artinya dengan cara yang teratur.",
+            "options": [],
+            "answer": true,
+            "explanation": "Benar. Arti kata sulit seperti sistematis dapat dicari di kamus."
+          },
+          {
+            "id": 57,
+            "type": "truefalse",
+            "question": "Kata tanya kapan digunakan untuk menanyakan tempat.",
+            "options": [],
+            "answer": false,
+            "explanation": "Salah. Kapan menanyakan waktu. Untuk menanyakan tempat digunakan di mana."
+          },
+          {
+            "id": 58,
+            "type": "truefalse",
+            "question": "Huruf kapital digunakan pada huruf pertama nama orang.",
+            "options": [],
+            "answer": true,
+            "explanation": "Benar. Huruf kapital juga dipakai pada huruf pertama awal kalimat."
+          },
+          {
+            "id": 59,
+            "type": "truefalse",
+            "question": "Kalimat 'Rani tidak masuk sekolah karena sakit' menggunakan kata penghubung yang menyatakan pilihan.",
+            "options": [],
+            "answer": false,
+            "explanation": "Salah. Karena menyatakan sebab atau alasan. Kata penghubung pilihan adalah atau."
+          },
+          {
+            "id": 60,
+            "type": "truefalse",
+            "question": "Pewawancara adalah orang yang memberikan informasi dalam wawancara.",
+            "options": [],
+            "answer": false,
+            "explanation": "Salah. Pewawancara mengajukan pertanyaan, sedangkan narasumber memberikan informasi."
+          }
+        ]
       }
     ]
   }

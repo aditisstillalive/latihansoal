@@ -19,6 +19,18 @@
     "name": "PAI & Budi Pekerti — Kelas IV",
     "questionFile": "questions_pai4.js"
   },
+  "binggris4": {
+    "name": "Bahasa Inggris — Kelas IV",
+    "questionFile": "questions_binggris4.js"
+  },
+  "senirupa4": {
+    "name": "Seni Rupa — Kelas IV",
+    "questionFile": "questions_senirupa4.js"
+  },
+  "sunda4": {
+    "name": "Bahasa Sunda — Kelas IV",
+    "questionFile": "questions_sunda4.js"
+  },
   "agama1": {
     "name": "PAI Bab 1 — Toleransi",
     "questionFile": "questions_agama.js"
